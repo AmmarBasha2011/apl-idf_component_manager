@@ -1,0 +1,20 @@
+{
+  "name": "idf_component_manager",
+  "package": "idf-component-manager",
+  "version": "1.0.0",
+  "title": "مكتبة idf_component_manager — مكتبة idf_component_manager للغة APL للغة APL",
+  "description": "مكتبة idf_component_manager للغة APL. كلمات عربية للغة APL تلف حزمة idf_component_manager.",
+  "entry": "idf_component_manager_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "idf-component-manager"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "idf_component_manager"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-idf_component_manager"
+}
